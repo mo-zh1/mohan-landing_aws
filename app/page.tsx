@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+
 import {
   ArrowRight,
   Database,
@@ -145,7 +145,7 @@ export default function MohanLanding() {
         <section className="pb-20 pt-20 md:pb-28 md:pt-28">
           <Container>
             <div className="grid items-start gap-14 lg:grid-cols-[1.02fr_0.98fr]">
-              <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+              <div>
                 <Badge variant="outline" className="mb-6 rounded-full border-zinc-800 bg-zinc-950 px-3 py-1 text-[11px] tracking-[0.2em] text-zinc-400">
                   PORPHYRY COPPER EXPLORATION
                 </Badge>
@@ -183,9 +183,9 @@ export default function MohanLanding() {
                   <Metric value="Soft" label="Expert geological reasoning is encoded as soft probabilistic guidance" />
                   <Metric value="3D" label="Outputs are probabilistic 3D subsurface models rather than a single interpretation" />
                 </div>
-              </motion.div>
+              </div>
 
-              <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}>
+              <div>
                 <div className="space-y-4">
                   <Panel label="Product" title="Probabilistic subsurface model workspace" height="h-[360px]" />
                   <div className="grid gap-4 md:grid-cols-2">
@@ -193,7 +193,7 @@ export default function MohanLanding() {
                     <Panel label="Mine development" title="Uncertainty maps and decision outputs" height="h-44" subtle />
                   </div>
                 </div>
-              </motion.div>
+              </div>
             </div>
           </Container>
         </section>
